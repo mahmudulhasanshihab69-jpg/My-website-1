@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmudul Hasan Shihab - Photo & Graphic Designer</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- FontAwesome for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+<style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+        background-color: #1a73e8;
+        color: #fff;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        animation: fadeInDown 1s ease;
+    }
+
+    header p {
+        margin-top: 10px;
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Navigation */
+    nav {
+        background-color: #0f5bb5;
+        display: flex;
+        justify-content: center;
+        padding: 12px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd57;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: url('https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d') center/cover no-repeat;
+        color: #fff;
+        position: relative;
+    }
+
+    .hero h2 {
+        font-size: 2.2em;
+        margin-bottom: 10px;
+        animation: fadeInUp 1.5s ease;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Sections */
+    .section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section h2 {
+        text-align: center;
+        margin-bottom: 50px;
+        color: #1a73e8;
+        position: relative;
+    }
+
+    /* Hover Cards */
+    .services, .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #0f5bb5;
+    }
+
+    /* Portfolio Lightbox */
+    .lightbox {
+        position: fixed;
+        top:0; left:0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.9);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 10000;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 80%;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #fff;
+    }
+
+    .lightbox:target {
+        display: flex;
+    }
+
+    /* Contact Form */
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input, textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+        width: 100%;
+    }
+
+    button {
+        padding: 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: #1a73e8;
+        color: #fff;
+        font-size: 1.1em;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background-color: #0f5bb5;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1a73e8;
+        color: #fff;
+        text-align: center;
+        padding: 25px 0;
+    }
+
+    footer a {
+        color: #ffdd57;
+        margin: 0 10px;
+        font-size: 1.3em;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes fadeInUp {
+        from {opacity:0; transform: translateY(30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInDown {
+        from {opacity:0; transform: translateY(-30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mahmudul Hasan Shihab</h1>
+    <p>Professional Photo Editor & Graphic Designer</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Transforming Ideas Into Visuals</h2>
+    <p>Creative, high-quality photo editing and graphic design for personal and business needs.</p>
+</section>
+
+<section class="section" id="services">
+    <h2>My Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Photo Editing</h3>
+            <p>Retouching, background removal, color correction, and enhancement.</p>
+        </div>
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Social media graphics, banners, thumbnails, and custom designs.</p>
+        </div>
+        <div class="card">
+            <h3>Branding</h3>
+            <p>Logo design, business cards, and complete brand visuals.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <a href="#img1" class="card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Portfolio 1"><h3>Project 1</h3></a>
+        <a href="#img2" class="card"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt="Portfolio 2"><h3>Project 2</h3></a>
+        <a href="#img3" class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Portfolio 3"><h3>Project 3</h3></a>
+    </div>
+
+    <!-- Lightbox Images -->
+    <div id="img1" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt=""></a></div>
+    <div id="img2" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt=""></a></div>
+    <div id="img3" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt=""></a></div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>Connect with me:</p>
+    <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+    <p>&copy; 2025 Mahmudul Hasan Shihab. All rights reserved.</p>
+</footer>
+
+<script>
+    // Contact Form Submission (Simple Alert for demo)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you! Your message has been sent.');
+        form.reset();
+    });
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmudul Hasan Shihab - Photo & Graphic Designer</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- FontAwesome for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+<style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+        background-color: #1a73e8;
+        color: #fff;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        animation: fadeInDown 1s ease;
+    }
+
+    header p {
+        margin-top: 10px;
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Navigation */
+    nav {
+        background-color: #0f5bb5;
+        display: flex;
+        justify-content: center;
+        padding: 12px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd57;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: url('https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d') center/cover no-repeat;
+        color: #fff;
+        position: relative;
+    }
+
+    .hero h2 {
+        font-size: 2.2em;
+        margin-bottom: 10px;
+        animation: fadeInUp 1.5s ease;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Sections */
+    .section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section h2 {
+        text-align: center;
+        margin-bottom: 50px;
+        color: #1a73e8;
+        position: relative;
+    }
+
+    /* Hover Cards */
+    .services, .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #0f5bb5;
+    }
+
+    /* Portfolio Lightbox */
+    .lightbox {
+        position: fixed;
+        top:0; left:0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.9);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 10000;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 80%;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #fff;
+    }
+
+    .lightbox:target {
+        display: flex;
+    }
+
+    /* Contact Form */
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input, textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+        width: 100%;
+    }
+
+    button {
+        padding: 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: #1a73e8;
+        color: #fff;
+        font-size: 1.1em;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background-color: #0f5bb5;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1a73e8;
+        color: #fff;
+        text-align: center;
+        padding: 25px 0;
+    }
+
+    footer a {
+        color: #ffdd57;
+        margin: 0 10px;
+        font-size: 1.3em;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes fadeInUp {
+        from {opacity:0; transform: translateY(30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInDown {
+        from {opacity:0; transform: translateY(-30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mahmudul Hasan Shihab</h1>
+    <p>Professional Photo Editor & Graphic Designer</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Transforming Ideas Into Visuals</h2>
+    <p>Creative, high-quality photo editing and graphic design for personal and business needs.</p>
+</section>
+
+<section class="section" id="services">
+    <h2>My Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Photo Editing</h3>
+            <p>Retouching, background removal, color correction, and enhancement.</p>
+        </div>
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Social media graphics, banners, thumbnails, and custom designs.</p>
+        </div>
+        <div class="card">
+            <h3>Branding</h3>
+            <p>Logo design, business cards, and complete brand visuals.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <a href="#img1" class="card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Portfolio 1"><h3>Project 1</h3></a>
+        <a href="#img2" class="card"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt="Portfolio 2"><h3>Project 2</h3></a>
+        <a href="#img3" class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Portfolio 3"><h3>Project 3</h3></a>
+    </div>
+
+    <!-- Lightbox Images -->
+    <div id="img1" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt=""></a></div>
+    <div id="img2" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt=""></a></div>
+    <div id="img3" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt=""></a></div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>Connect with me:</p>
+    <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+    <p>&copy; 2025 Mahmudul Hasan Shihab. All rights reserved.</p>
+</footer>
+
+<script>
+    // Contact Form Submission (Simple Alert for demo)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you! Your message has been sent.');
+        form.reset();
+    });
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmudul Hasan Shihab - Photo & Graphic Designer</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- FontAwesome for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+<style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+        background-color: #1a73e8;
+        color: #fff;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        animation: fadeInDown 1s ease;
+    }
+
+    header p {
+        margin-top: 10px;
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Navigation */
+    nav {
+        background-color: #0f5bb5;
+        display: flex;
+        justify-content: center;
+        padding: 12px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd57;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: url('https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d') center/cover no-repeat;
+        color: #fff;
+        position: relative;
+    }
+
+    .hero h2 {
+        font-size: 2.2em;
+        margin-bottom: 10px;
+        animation: fadeInUp 1.5s ease;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+        animation: fadeIn 2s ease;
+    }
+
+    /* Sections */
+    .section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section h2 {
+        text-align: center;
+        margin-bottom: 50px;
+        color: #1a73e8;
+        position: relative;
+    }
+
+    /* Hover Cards */
+    .services, .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #0f5bb5;
+    }
+
+    /* Portfolio Lightbox */
+    .lightbox {
+        position: fixed;
+        top:0; left:0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.9);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 10000;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 80%;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #fff;
+    }
+
+    .lightbox:target {
+        display: flex;
+    }
+
+    /* Contact Form */
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input, textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+        width: 100%;
+    }
+
+    button {
+        padding: 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: #1a73e8;
+        color: #fff;
+        font-size: 1.1em;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background-color: #0f5bb5;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1a73e8;
+        color: #fff;
+        text-align: center;
+        padding: 25px 0;
+    }
+
+    footer a {
+        color: #ffdd57;
+        margin: 0 10px;
+        font-size: 1.3em;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes fadeInUp {
+        from {opacity:0; transform: translateY(30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInDown {
+        from {opacity:0; transform: translateY(-30px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mahmudul Hasan Shihab</h1>
+    <p>Professional Photo Editor & Graphic Designer</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Transforming Ideas Into Visuals</h2>
+    <p>Creative, high-quality photo editing and graphic design for personal and business needs.</p>
+</section>
+
+<section class="section" id="services">
+    <h2>My Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Photo Editing</h3>
+            <p>Retouching, background removal, color correction, and enhancement.</p>
+        </div>
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Social media graphics, banners, thumbnails, and custom designs.</p>
+        </div>
+        <div class="card">
+            <h3>Branding</h3>
+            <p>Logo design, business cards, and complete brand visuals.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <a href="#img1" class="card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Portfolio 1"><h3>Project 1</h3></a>
+        <a href="#img2" class="card"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt="Portfolio 2"><h3>Project 2</h3></a>
+        <a href="#img3" class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Portfolio 3"><h3>Project 3</h3></a>
+    </div>
+
+    <!-- Lightbox Images -->
+    <div id="img1" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt=""></a></div>
+    <div id="img2" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b" alt=""></a></div>
+    <div id="img3" class="lightbox"><a href="#"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt=""></a></div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>Connect with me:</p>
+    <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+    <p>&copy; 2025 Mahmudul Hasan Shihab. All rights reserved.</p>
+</footer>
+
+<script>
+    // Contact Form Submission (Simple Alert for demo)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you! Your message has been sent.');
+        form.reset();
+    });
+</script>
+
+</body>
+</html>
